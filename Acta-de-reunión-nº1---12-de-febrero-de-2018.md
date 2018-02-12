@@ -1,6 +1,6 @@
 Reunidos:
 
-Miguel Martínez Serrano (UO237030)
+Miguel Martínez Serrano (UO237030)`<br>`
 José Antonio Marín Álvarez (UO212006)
 Daniel Martínez Valerinao (UO252438)
 Andrés Ángel González Granda (UO68216)
